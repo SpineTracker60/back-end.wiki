@@ -1,7 +1,7 @@
 Welcome to the back-end wiki!
 
 # SpineTracker 백엔드 팀 가이드 문서
-- [Devigation Backend Guide](https://github.com/The-Dark-Nights/back-end/wiki/Devigation-Backend-Guide)
+- [SpineTracker Backend Guide](https://github.com/SpineTracker60/back-end/wiki/SpineTracker-Backend-Guide)
 
 ## SpineTracker Authentication And Authorization
 - [Authentication And Authorization](https://github.com/The-Dark-Nights/back-end/wiki/Authentication-And-Authorization)
